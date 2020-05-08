@@ -29,7 +29,7 @@ Use three BC337 (NPN) to switch Axis (1 Port toggle) and Feedrate (2 Ports mux):
  Digital 2, 3, 6 : switching transistors (see source)
  Digital 4,5 : Inputs for Buttons Axis and Feedrate to GND
  
- Couple all GND, Arduino and Mach3 together !
+ **Couple all GND, Arduino and Mach3 together !**
  
 ![]( http://www.cbmhardware.de/git/axis.jpg)
 
